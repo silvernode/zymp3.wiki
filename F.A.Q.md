@@ -9,8 +9,8 @@
       However the most common reason for errors is actually the youtube servers.  
       When youtube changes something server-side, this may break youtube-dl  
       which is generally fixed in a timely fashion by the youtube-dl developers.  
-      Simply updating youtube-dl via your package manager or by running `youtube-dl -U`  
-      Should fix the issue. 
+      Simply updating youtube-dl via your package manager or by running 
+      `youtube-dl -U` should fix the issue. 
  
 
 
